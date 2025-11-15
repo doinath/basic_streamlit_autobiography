@@ -1,0 +1,28 @@
+
+
+.drop-shadow {
+    font-size: 3em;
+    font-weight: bold;
+    text-shadow: 4px 4px 8px rgba(255, 255, 255, 0.7);
+    display: block;
+    padding: 15px;
+}
+
+.title {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* .profile-container {
+     text-align: right;
+    float: right;
+    padding-right: 10px;
+    margin-right: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.profile-container img {
+    max-width: 100%;
+    height: auto;
+} */
